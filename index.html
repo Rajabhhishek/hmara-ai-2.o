@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamar AI - System AI Agent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>हमर AI</h2>
+            </div>
+
+            <!-- Profile Card -->
+            <div class="profile-card">
+                <div class="profile-img">
+                    <div class="avatar">🤖</div>
+                </div>
+                <h3 class="profile-name">Hamar AI</h3>
+                <p class="profile-title">System AI Agent</p>
+                <p class="profile-desc">We build system AI agents</p>
+            </div>
+
+            <!-- New Chat Button -->
+            <button class="btn-new-chat" id="newChatBtn">
+                <span>+ New Chat</span>
+            </button>
+
+            <!-- Conversations History -->
+            <div class="history-section">
+                <h4>Recent Chats</h4>
+                <div class="conversations-list" id="conversationsList">
+                    <!-- Conversations will be dynamically added here -->
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+            <!-- Header -->
+            <header class="chat-header">
+                <div class="header-content">
+                    <h1>Hamar AI Chat</h1>
+                    <p>Welcome to your AI Assistant</p>
+                </div>
+                <button class="btn-clear-chat" id="clearChatBtn" title="Clear chat history">
+                    🗑️ Clear
+                </button>
+            </header>
+
+            <!-- Messages Container -->
+            <div class="messages-container" id="messagesContainer">
+                <div class="welcome-message">
+                    <h2>👋 Welcome to Hamar AI</h2>
+                    <p>Start a conversation with your AI assistant</p>
+                    <div class="welcome-tips">
+                        <p>💡 Ask me anything about:</p>
+                        <ul>
+                            <li>General Knowledge</li>
+                            <li>Programming & Tech</li>
+                            <li>Business & Strategy</li>
+                            <li>Creative Ideas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-area">
+                <form class="message-form" id="messageForm">
+                    <div class="input-wrapper">
+                        <input 
+                            type="text" 
+                            id="messageInput" 
+                            class="message-input" 
+                            placeholder="Type your message here... (Press Enter to send)"
+                            autocomplete="off"
+                        >
+                        <button type="submit" class="btn-send" id="sendBtn">
+                            <span>Send</span>
+                            <span class="send-icon">➤</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
